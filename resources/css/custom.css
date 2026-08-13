@@ -1,0 +1,1128 @@
+body {
+    background: linear-gradient(135deg, #07111f, #101d35, #09121f);
+    min-height: 100vh;
+}
+
+.card {
+    border: none;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0);
+    transition: 0.35s ease;
+}
+.card h1,
+.card h2,
+.card h3,
+.card h4,
+.card h5,
+.card h6,
+.card p,
+.card strong,
+.card span {
+    color: #fff;
+}
+.small {
+    color: #fff;
+}
+
+.card-body {
+    background: #162033;
+    color: #ffffff;
+    border: none;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    transition: 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 60px rgba(37, 99, 235, 0.18);
+}
+
+.btn-primary {
+    border-radius: 12px;
+    font-weight: 600;
+}
+
+img.rounded-circle {
+    border: 5px solid #fff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.navbar {
+    background: rgba(255, 255, 255, 0.75) !important;
+
+    backdrop-filter: blur(18px);
+
+    -webkit-backdrop-filter: blur(18px);
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+
+    padding: 15px 25px;
+
+    z-index: 999;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+
+    font-weight: 700;
+
+    color: #2563eb !important;
+}
+
+.nav-link {
+    color: #374151 !important;
+
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #2563eb !important;
+}
+
+.navbar-toggler {
+    border: none;
+
+    box-shadow: none !important;
+}
+
+.dropdown-menu {
+    border: none;
+
+    border-radius: 18px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+
+    padding: 12px;
+}
+
+.dropdown-item {
+    border-radius: 10px;
+
+    padding: 10px 15px;
+
+    transition: 0.3s;
+}
+
+.dropdown-item:hover {
+    background: #eef4ff;
+
+    color: #2563eb;
+}
+
+.btn-dark {
+    width: 55px;
+
+    height: 55px;
+
+    border-radius: 16px;
+
+    background: #2563eb !important;
+
+    border: none;
+
+    color: white;
+
+    box-shadow: 0 15px 35px rgba(37, 99, 235, 0.35);
+
+    transition: 0.3s;
+}
+
+.btn-dark:hover {
+    transform: translateY(-5px);
+
+    background: #1d4ed8 !important;
+}
+
+.offcanvas {
+    border: none;
+
+    border-radius: 0 22px 22px 0;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+
+    background: #ffffff;
+}
+
+.offcanvas-header {
+    border-bottom: 1px solid #ececec;
+}
+
+.offcanvas-title {
+    color: #2563eb;
+
+    font-weight: 700;
+}
+
+.offcanvas-body {
+    padding: 25px;
+}
+
+.offcanvas .btn-danger {
+    width: 100%;
+
+    border-radius: 12px;
+
+    padding: 10px;
+
+    font-weight: 600;
+}
+
+.navbar,
+.offcanvas,
+.dropdown-menu {
+    transition: 0.3s;
+}
+
+.error-text {
+    display: block;
+}
+
+.image {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    margin-top: 40px;
+    margin-bottom: 30px;
+}
+
+.hero-section {
+    height: 550px;
+    background-image: url("../images/homepage/GymratFit.png");
+    background-size: cover;
+    background-position: center;
+    border-radius: 25px;
+    overflow: hidden;
+    position: relative;
+    margin-top: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.hero-overlay {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.85),
+        rgba(0, 0, 0, 0.45),
+        rgba(0, 0, 0, 0.2)
+    );
+
+    padding: 70px;
+}
+
+.hero-section h1 {
+    color: white;
+    font-size: 70px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.hero-section h1 span {
+    color: #ff7300;
+}
+
+.hero-section p {
+    color: #ddd;
+    font-size: 20px;
+    margin-top: 20px;
+    width: 500px;
+}
+
+.btn-warning {
+    background: #ff7300;
+    border: none;
+}
+
+.btn-warning:hover {
+    background: #ff5500;
+}
+
+.dashboard-card {
+    background: white;
+    border-radius: 20px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.4s;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-card:hover {
+    transform: translateY(-10px);
+
+    box-shadow: 0 20px 40px rgba(255, 115, 0, 0.3);
+}
+
+.dashboard-card h2 {
+    color: #ff7300;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.action-card {
+    background: linear-gradient(135deg, #202020, #353535);
+    color: white;
+    border-radius: 20px;
+    text-align: center;
+    padding: 35px;
+    transition: 0.4s;
+}
+
+.action-card:hover {
+    transform: scale(1.05);
+
+    background: #ff7300;
+}
+
+.action-card i {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.workout-card {
+    background: #464b5365;
+    border-radius: 25px;
+    padding: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    position: relative;
+    overflow: hidden;
+    height: 100%;
+}
+
+.workout-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.15);
+}
+
+.workout-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6px;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.plan-badge {
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.day-badge {
+    background: #f1f5f9;
+    padding: 8px 16px;
+    border-radius: 30px;
+    font-weight: 600;
+    color: #555;
+}
+
+.duration-box {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.duration-number {
+    font-size: 70px;
+    font-weight: 800;
+    color: #0072ff;
+    line-height: 1;
+}
+
+.duration-text {
+    color: #777;
+    font-size: 18px;
+}
+
+.details {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.tips-box {
+    background: #fff8dc;
+    border-left: 4px solid #ffc107;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.btn-primary {
+    border: none;
+    border-radius: 50px;
+    padding: 12px;
+    font-weight: 600;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+}
+
+.btn-primary:hover {
+    transform: scale(1.03);
+}
+
+.exercise-card {
+    background: #9097a165;
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.556);
+    transition: 0.3s;
+    border: 2px solid transparent;
+}
+
+.exercise-card:hover {
+    transform: translateY(-8px);
+    border-color: #0d6efd;
+    box-shadow: 0 20px 35px rgba(13, 110, 253, 0.25);
+}
+
+.exercise-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.muscle {
+    background: #0d6efd;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.weight {
+    background: #198754;
+    color: white;
+    padding: 6px 18px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.exercise-card h3 {
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.exercise-info {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.info-box {
+    flex: 1;
+    background: #f8f9fa;
+    border-radius: 15px;
+    text-align: center;
+    padding: 15px;
+}
+
+.info-box h5 {
+    color: #6c757d;
+    font-size: 15px;
+}
+
+.info-box p {
+    margin: 0;
+    font-size: 28px;
+    font-weight: bold;
+    color: #0d6efd;
+}
+
+.exercise-card:hover .info-box {
+    background: #eef5ff;
+}
+
+.meal-title {
+    color: #1e293b;
+    letter-spacing: 1px;
+}
+
+.meal-card {
+    background: #fff;
+    border-radius: 20px;
+    padding: 28px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    transition: 0.35s;
+    border-left: 8px solid transparent;
+}
+
+.meal-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+.mid-card {
+    border-color: #ffc107;
+}
+
+.meal-badge {
+    color: white;
+    font-weight: bold;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 14px;
+}
+
+.calories {
+    background: #f8f9fa;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-weight: 700;
+    color: #ff5722;
+}
+
+.nutrition {
+    border-radius: 15px;
+    padding: 18px;
+    color: white;
+}
+
+.nutrition h5 {
+    margin-bottom: 5px;
+    font-weight: 700;
+}
+
+.protein {
+    background: linear-gradient(135deg, #00b09b, #96c93d);
+}
+
+.carbs {
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+}
+
+.fats {
+    background: linear-gradient(135deg, #ff9966, #ff5e62);
+}
+
+.meal-card p {
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .meal-card {
+        padding: 22px;
+    }
+}
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.container {
+    position: relative;
+    z-index: 2;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.meal-title {
+    font-size: 3rem;
+    font-weight: 800;
+    color: white;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.text-muted {
+    color: #bfc9d4 !important;
+    font-size: 18px;
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.meal-card {
+    position: relative;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+
+    border-radius: 28px;
+
+    overflow: hidden;
+
+    transition: 0.45s;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+}
+
+/* Gradient Border */
+
+.meal-card::before {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    padding: 2px;
+
+    border-radius: 28px;
+
+    background: linear-gradient(135deg, #00e5ff, #2979ff, #7c4dff, #00e676);
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite: xor;
+
+    mask-composite: exclude;
+}
+
+/* Glow Circle */
+
+.meal-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+
+    height: 220px;
+
+    background: #2979ff25;
+
+    border-radius: 50%;
+
+    top: -110px;
+
+    right: -90px;
+}
+
+.meal-card::before,
+.meal-card::after {
+    pointer-events: none;
+}
+vb cs
+
+/* Hover */
+
+.meal-card:hover {
+    transform: translateY(-12px);
+
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.55),
+        0 0 25px rgba(41, 121, 255, 0.35);
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.meal-header {
+    text-align: center;
+
+    padding: 35px 20px;
+}
+
+.meal-header h3 {
+    color: white;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    margin-bottom: 15px;
+}
+
+.serving {
+    display: inline-block;
+
+    background: rgba(255, 255, 255, 0.12);
+
+    color: white;
+
+    padding: 8px 20px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+
+    letter-spacing: 1px;
+}
+
+/* ===========================
+   CALORIES
+=========================== */
+
+.calorie-box {
+    text-align: center;
+
+    padding-bottom: 30px;
+}
+
+.cal-number {
+    display: block;
+
+    font-size: 70px;
+
+    font-weight: 900;
+
+    color: #00e676;
+
+    line-height: 1;
+
+    text-shadow: 0 0 15px rgba(0, 230, 118, 0.45);
+}
+
+.cal-text {
+    color: #d8dee8;
+
+    font-size: 16px;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+}
+
+/* ===========================
+   MACROS
+=========================== */
+
+.macro-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 15px;
+
+    padding: 25px;
+}
+
+.macro {
+    border-radius: 20px;
+
+    text-align: center;
+
+    padding: 22px 10px;
+
+    transition: 0.35s;
+
+    cursor: pointer;
+}
+
+.macro:hover {
+    transform: translateY(-8px) scale(1.05);
+}
+
+.macro h5 {
+    margin: 0;
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: white;
+}
+
+.macro small {
+    color: white;
+
+    letter-spacing: 1px;
+}
+
+/* Protein */
+
+.protein {
+    background: linear-gradient(135deg, #ff4b2b, #ff416c);
+
+    box-shadow: 0 10px 25px rgba(255, 65, 108, 0.35);
+}
+
+/* Carbs */
+
+.carbs {
+    background: linear-gradient(135deg, #ffb347, #ffcc33);
+
+    box-shadow: 0 10px 25px rgba(255, 179, 71, 0.35);
+}
+
+/* Fats */
+
+.fats {
+    background: linear-gradient(135deg, #00c853, #64dd17);
+
+    box-shadow: 0 10px 25px rgba(0, 200, 83, 0.35);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 991px) {
+    .macro-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .meal-title {
+        font-size: 2.2rem;
+    }
+
+    .cal-number {
+        font-size: 50px;
+    }
+
+    .meal-header h3 {
+        font-size: 22px;
+    }
+
+    .macro-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.edit-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+    border-radius: 50px;
+    padding: 10px 22px;
+    font-weight: 600;
+    box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 768px) {
+    .edit-btn {
+        top: 15px;
+        right: 15px;
+        padding: 8px 18px;
+        font-size: 14px;
+    }
+}
+
+/* ==========================================
+   BMI PAGE
+========================================== */
+
+/* ==========================================
+   HEADER
+========================================== */
+
+.bmi-header {
+    margin-bottom: 40px;
+}
+
+.bmi-icon {
+    width: 90px;
+    height: 90px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 38px;
+    color: #fff;
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+    box-shadow: 0 10px 30px rgba(37, 99, 235, 0.35);
+}
+
+.bmi-header h2 {
+    margin-top: 20px;
+    font-weight: 700;
+}
+
+.bmi-header p {
+    color: #94a3b8 !important;
+}
+
+/* ==========================================
+   CARDS
+========================================== */
+
+.bmi-card,
+.result-card {
+    background: #162033;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card-header {
+    padding: 20px 30px;
+
+    background: #1b2942;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.card-header h4 {
+    margin: 0;
+
+    font-size: 22px;
+
+    font-weight: 700;
+}
+
+.card-body {
+    padding: 30px;
+}
+
+/* ==========================================
+   FORM
+========================================== */
+
+.form-label {
+    color: #cbd5e1;
+
+    margin-bottom: 8px;
+
+    font-weight: 600;
+}
+
+.bmi-input {
+    height: 58px;
+
+    border-radius: 12px;
+
+    border: 1px solid #334155;
+
+    background: #0f172a !important;
+
+    color: white !important;
+
+    transition: 0.25s;
+}
+
+.bmi-input::placeholder {
+    color: #64748b;
+}
+
+.bmi-input:focus {
+    background: #0f172a !important;
+
+    color: white !important;
+
+    border-color: #3b82f6;
+
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.15);
+}
+
+.bmi-btn {
+    width: 100%;
+
+    height: 56px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #2563eb, #3b82f6);
+
+    color: white;
+
+    font-weight: 700;
+
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.bmi-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 25px rgba(37, 99, 235, 0.35);
+}
+
+/* ==========================================
+   RESULT CARD
+========================================== */
+
+.result-card {
+    padding: 30px;
+
+    text-align: center;
+
+    height: 100%;
+}
+
+.result-title {
+    display: block;
+
+    color: #94a3b8;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+#bmi_result {
+    font-size: 70px;
+
+    font-weight: 800;
+
+    color: #60a5fa;
+
+    margin-bottom: 10px;
+}
+
+.status-badge {
+    display: inline-block;
+
+    padding: 10px 20px;
+
+    border-radius: 30px;
+
+    background: #1e293b;
+
+    color: #e2e8f0;
+
+    font-weight: 600;
+
+    margin-bottom: 30px;
+}
+
+/* ==========================================
+   RECOMMENDATION
+========================================== */
+
+.recommendation {
+    background: #0f172a;
+
+    border-radius: 12px;
+
+    padding: 18px;
+
+    margin-bottom: 30px;
+
+    text-align: left;
+}
+
+.recommendation h6 {
+    color: #60a5fa;
+
+    margin-bottom: 10px;
+}
+
+.recommendation p {
+    margin: 0;
+
+    color: #cbd5e1;
+
+    line-height: 1.6;
+}
+
+/* ==========================================
+   BMI TABLE
+========================================== */
+
+.bmi-table {
+    margin-top: 10px;
+}
+
+.bmi-table h5 {
+    text-align: left;
+
+    margin-bottom: 20px;
+
+    font-weight: 700;
+}
+
+.bmi-table table {
+    margin-bottom: 0;
+}
+
+.bmi-table thead th {
+    color: #94a3b8;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    font-weight: 600;
+
+    padding-bottom: 12px;
+}
+
+.bmi-table tbody td {
+    color: #e2e8f0;
+
+    padding: 15px 10px;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bmi-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Active BMI row */
+
+.bmi-table tbody tr.active {
+    background: #2563eb;
+
+    border-radius: 10px;
+}
+
+.bmi-table tbody tr.active td {
+    color: white;
+
+    font-weight: 700;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 991px) {
+    .result-card {
+        margin-top: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    .card-body {
+        padding: 20px;
+    }
+
+    .result-card {
+        padding: 20px;
+    }
+
+    #bmi_result {
+        font-size: 55px;
+    }
+}
