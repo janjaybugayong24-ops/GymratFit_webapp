@@ -1,6 +1,7 @@
+
 class admins {
     constructor() {
-        this.validate = new validation();
+        this.validate = validation;
         this.adminValidation = new admin_validation();
         this.fetchData = new fetch_data(this);
     }

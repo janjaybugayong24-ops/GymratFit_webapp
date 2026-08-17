@@ -6,10 +6,7 @@
      <!--JAVASCRIPT CDN LINKS FOR OWL CAROUSEL LIBRARIES-->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
 
-    <script src="{{asset('frontend/js/validation.js')}}"></script>
-    <script src="{{asset('frontend/js/fetch_data.js')}}"></script>
-    <script src="{{asset('frontend/js/admin_validation.js')}}"></script>
-    <script src="{{asset('frontend/js/admins.js')}}"></script>
+   @vite('resources/js/app.js')
 
      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 

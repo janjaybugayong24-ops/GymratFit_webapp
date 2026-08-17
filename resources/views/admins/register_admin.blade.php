@@ -36,14 +36,20 @@
                     <label for="reason" class="form-label fw-semibold text-secondary small">Password</label>
 
                      <input type="password" class="form-control form-control-lg bg-light fs-6" name="password" id="password">
+                     <input type="checkbox" id="admin_show_hide">
+                     <label class="form-label fw-semibold text-secondary small">Show Password</label>
                     <div class="text-danger error-text small mt-1 fw-medium" id="password_error"></div>
                 </div>
 
                   <div class="mb-4">
                     <label for="reason" class="form-label fw-semibold text-secondary small">Confirm Password</label>
-
                      <input type="password" class="form-control form-control-lg bg-light fs-6" name="password_confirmation" id="password_confirmation" >
+
+                     <input type="checkbox" id="admin_show_hide_reg">
+                     <label class="form-label fw-semibold text-secondary small">Show Confirm Password</label>
+
                     <div class="text-danger error-text small mt-1 fw-medium" id="confirm_password_error"></div>
+                     
                 </div>
 
                  <div class="mb-4">

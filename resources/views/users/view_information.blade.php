@@ -156,7 +156,7 @@
 
                                 <div class="card-body">
 
-                                    <small>
+                                    <small  class="global_small">
                                         Body Type
                                     </small>
 
@@ -176,7 +176,7 @@
 
                                 <div class="card-body">
 
-                                    <small>
+                                    <small  class="global_small">
                                         Experience
                                     </small>
 
@@ -196,7 +196,7 @@
 
                                 <div class="card-body">
 
-                                    <small>
+                                    <small  class="global_small">
                                         Activity
                                     </small>
 
